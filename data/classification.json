@@ -1,0 +1,22 @@
+{
+  "_note": "Build-time classification only. These library entries have no 'ty' (type) field in the app's data, so their type is stated here so they can be placed in the right category hub. This file never changes the app or any scene data.",
+  "types": {
+    "Breaking Bad": "Series",
+    "Game of Thrones": "Series",
+    "Squid Game": "Series",
+    "Stranger Things": "Series",
+    "The Office": "Series",
+    "Avatar: The Last Airbender": "Series",
+    "Naruto": "Anime",
+    "Dragon Ball Z": "Anime",
+    "Attack on Titan": "Anime",
+    "Inception": "Movie",
+    "Interstellar": "Movie",
+    "John Wick": "Movie",
+    "Titanic": "Movie",
+    "Fast & Furious": "Movie",
+    "Toy Story": "Animated Movie",
+    "The Lion King": "Animated Movie",
+    "Shrek": "Animated Movie"
+  }
+}

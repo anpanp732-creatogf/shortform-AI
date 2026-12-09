@@ -1,0 +1,308 @@
+{
+ "scene": [
+  {
+   "q": "Joker stairs dance",
+   "items": [
+    {
+     "name": "Stair Dance",
+     "cat": "Best Transformation",
+     "moment": "Joker (2019): Arthur dances down the steps",
+     "src": "",
+     "hook": "Split-screen the first and last frame, then play the change.",
+     "edit": "Speed ramp through the change, flash cut on the reveal, glow grade."
+    },
+    {
+     "name": "Bathroom Dance",
+     "cat": "Most Satisfying",
+     "moment": "Joker (2019): Arthur dances after the subway",
+     "src": "",
+     "hook": "Start on the finished result, rewind and show how it happened.",
+     "edit": "Match cuts, smooth loops, ASMR-style sound design."
+    },
+    {
+     "name": "Hospital Explosion Walk",
+     "cat": "Most Hype",
+     "moment": "The Dark Knight: Joker walks out as the hospital blows",
+     "src": "",
+     "hook": "Open on the final beat of the build-up, then run the full sequence.",
+     "edit": "Beat-synced cuts, speed ramps, bass drops on impact frames."
+    },
+    {
+     "name": "Murray Franklin Show",
+     "cat": "Most Unexpected",
+     "moment": "Joker (2019): the live TV scene",
+     "src": "",
+     "hook": "Tease \"watch the left side\" or the reveal, then play to the twist.",
+     "edit": "Freeze-frame, rewind sound, zoom on the detail."
+    }
+   ]
+  },
+  {
+   "q": "emotional",
+   "items": [
+    {
+     "name": "Divers in the Basement",
+     "cat": "Most Emotional",
+     "moment": "Chernobyl: the water valves",
+     "src": "Chernobyl (HBO)",
+     "hook": "Open with the line or look that breaks the character, then cut to the lead-up.",
+     "edit": "Slow-mo, muted colour grade, soft piano, one text line."
+    },
+    {
+     "name": "“Till the End of the Line”",
+     "cat": "Most Emotional",
+     "moment": "The Winter Soldier: Cap to Bucky",
+     "src": "Captain America: The Winter Soldier (2014)",
+     "hook": "Open with the line or look that breaks the character, then cut to the lead-up.",
+     "edit": "Slow-mo, muted colour grade, soft piano, one text line."
+    },
+    {
+     "name": "Deadshot's Daughter",
+     "cat": "Most Emotional",
+     "moment": "Suicide Squad: the emotional moment",
+     "src": "Suicide Squad (2016)",
+     "hook": "Open with the line or look that breaks the character, then cut to the lead-up.",
+     "edit": "Slow-mo, muted colour grade, soft piano, one text line."
+    }
+   ]
+  },
+  {
+   "q": "playstation",
+   "items": [
+    {
+     "name": "Hanging Train Opening",
+     "cat": "Best Hook",
+     "moment": "Uncharted 2: Nate wakes on a train hanging off a cliff",
+     "src": "Uncharted",
+     "hook": "Start on the most intense frame, then rewind into context.",
+     "edit": "Hard cut on the beat, punch-in zoom, bold on-screen text in the first 2 seconds."
+    },
+    {
+     "name": "Aunt May's Goodbye",
+     "cat": "Most Emotional",
+     "moment": "Marvel's Spider-Man: the emotional scene",
+     "src": "Marvel's Spider-Man",
+     "hook": "Open with the line or look that breaks the character, then cut to the lead-up.",
+     "edit": "Slow-mo, muted colour grade, soft piano, one text line."
+    },
+    {
+     "name": "Leviathan Axe Recall",
+     "cat": "Most Satisfying",
+     "moment": "God of War (2018): the axe returns to his hand",
+     "src": "God of War",
+     "hook": "Start on the finished result, rewind and show how it happened.",
+     "edit": "Match cuts, smooth loops, ASMR-style sound design."
+    }
+   ]
+  }
+ ],
+ "title": {
+  "d": "Cave Breakout",
+  "work": "Iron Man",
+  "youtube": [
+   {
+    "txt": "How Cave Breakout Actually Works #Shorts",
+    "meta": "curiosity · 40/100 chars"
+   },
+   {
+    "txt": "This Iron Man Moment Never Gets Old #Shorts",
+    "meta": "hype · 43/100 chars · keyword up front"
+   },
+   {
+    "txt": "Cave Breakout Hits Harder Every Time #Shorts",
+    "meta": "emotional · 44/100 chars"
+   },
+   {
+    "txt": "Cave Breakout Out of Context #Shorts",
+    "meta": "funny · 36/100 chars"
+   },
+   {
+    "txt": "The Cold Truth Behind Cave Breakout #Shorts",
+    "meta": "dark · 43/100 chars"
+   }
+  ],
+  "instagram": [
+   {
+    "txt": "🤔 What Really Happens in Cave Breakout?\nSend this to a fan 👇",
+    "meta": "curiosity · hook line 37 chars · fits before “…more”"
+   },
+   {
+    "txt": "🔥 Cave Breakout Still Gives Me Chills\nWhich scene is next? Comment below 👇",
+    "meta": "hype · hook line 35 chars · fits before “…more”"
+   },
+   {
+    "txt": "💔 Still Not Over Cave Breakout\nSend this to a fan 👇",
+    "meta": "emotional · hook line 28 chars · fits before “…more”"
+   },
+   {
+    "txt": "😂 Cave Breakout Out of Context\nSend this to a fan 👇",
+    "meta": "funny · hook line 28 chars · fits before “…more”"
+   },
+   {
+    "txt": "🖤 The Dark Side of Cave Breakout\nSend this to a fan 👇",
+    "meta": "dark · hook line 30 chars · fits before “…more”"
+   }
+  ]
+ },
+ "hash": {
+  "q": "Batman Joker interrogation",
+  "ytBest": {
+   "top": [
+    "#Batman",
+    "#JokerInterrogation",
+    "#Shorts"
+   ],
+   "why": "#Batman (franchise) · #JokerInterrogation (this scene) · #Shorts (platform)",
+   "all": [
+    "#Batman",
+    "#JokerInterrogation",
+    "#Shorts"
+   ],
+   "groups": []
+  },
+  "ytFull": {
+   "top": [
+    "#Batman",
+    "#JokerInterrogation",
+    "#Shorts"
+   ],
+   "why": "#Batman (franchise) · #JokerInterrogation (this scene) · #Shorts (platform)",
+   "all": [
+    "#Batman",
+    "#JokerInterrogation",
+    "#Shorts",
+    "#BruceWayne",
+    "#BatmanJoker",
+    "#DarkKnight",
+    "#BatmanEdit",
+    "#BatmanInterrogation",
+    "#YouTubeShorts",
+    "#DCUniverse",
+    "#FanEdit",
+    "#BatmanMoments",
+    "#CharacterEdit",
+    "#Joker",
+    "#MovieEdits"
+   ],
+   "groups": [
+    [
+     "Platform",
+     [
+      "#YouTubeShorts"
+     ]
+    ],
+    [
+     "Character",
+     [
+      "#BruceWayne"
+     ]
+    ],
+    [
+     "This scene",
+     [
+      "#BatmanJoker",
+      "#BatmanInterrogation"
+     ]
+    ],
+    [
+     "Universe",
+     [
+      "#DarkKnight",
+      "#DCUniverse",
+      "#Joker"
+     ]
+    ],
+    [
+     "Edit style",
+     [
+      "#BatmanEdit",
+      "#BatmanMoments"
+     ]
+    ],
+    [
+     "Niche",
+     [
+      "#FanEdit",
+      "#CharacterEdit",
+      "#MovieEdits"
+     ]
+    ]
+   ]
+  },
+  "igBest": {
+   "top": [
+    "#Batman",
+    "#JokerInterrogation",
+    "#BruceWayne",
+    "#FanEdit",
+    "#Reels"
+   ],
+   "why": "#Batman (franchise) · #JokerInterrogation (this scene) · #BruceWayne (character) · #FanEdit (niche) · #Reels (platform)",
+   "all": [
+    "#Batman",
+    "#JokerInterrogation",
+    "#BruceWayne",
+    "#FanEdit",
+    "#Reels"
+   ],
+   "groups": []
+  }
+ },
+ "tags": {
+  "q": "Iron Man 3 mandarin twist",
+  "primary": [
+   "iron man 3 mandarin twist",
+   "iron man 3 mandarin twist shorts",
+   "iron man 3 edit"
+  ],
+  "variations": [
+   "iron man 3",
+   "ironman3",
+   "iron-man-3",
+   "iron man 3 2013",
+   "iron man 3 movie",
+   "tony stark iron man 3",
+   "tony stark"
+  ],
+  "secondary": [
+   "iron man 3 mandarin twist moment",
+   "iron man 3 fan edit",
+   "iron man 3 movie clips",
+   "iron man 3 short clip",
+   "iron man 3 best moments",
+   "iron man 3 scene explained"
+  ],
+  "queries": [
+   "mandarin twist scene from iron man 3",
+   "iron man 3 mandarin twist scene explained",
+   "iron man 3 mandarin twist clip",
+   "iron man 3 mandarin twist moments ranked"
+  ],
+  "tags": [
+   "iron man 3 mandarin twist",
+   "iron man 3 mandarin twist shorts",
+   "iron man 3 edit",
+   "iron man 3",
+   "ironman3",
+   "iron-man-3",
+   "iron man 3 2013",
+   "iron man 3 movie",
+   "tony stark iron man 3",
+   "tony stark",
+   "iron man 3 mandarin twist moment",
+   "iron man 3 fan edit",
+   "iron man 3 movie clips",
+   "iron man 3 short clip",
+   "iron man 3 best moments",
+   "iron man 3 scene explained",
+   "marvel",
+   "mcu",
+   "ironman",
+   "tonystark",
+   "shorts",
+   "youtube shorts"
+  ],
+  "n": 372,
+  "desc": "Iron Man 3 (2013): mandarin twist — watch the mandarin twist scene in under a minute. Subscribe for more iron man 3 edits and viral movie moments. #Shorts"
+ }
+}
